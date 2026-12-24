@@ -520,6 +520,477 @@
       .nav-list { display: flex; }
       .nav-item { border-bottom: none; border-right: 1px solid rgba(255, 255, 255, 0.25); white-space: nowrap; }
     }
+
+    /* Sous-module Paiements par mois & Grandes cases Caisse */
+    .submodule-box {
+      margin-top: 18px;
+      background: #ffffff;
+      border: 2px solid #93c5fd;
+      border-radius: 8px;
+      padding: 16px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    }
+
+    .submodule-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+    }
+
+    .submodule-title {
+      color: var(--navy);
+      font-size: 18px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    .pm-summary-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .pm-stat-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 10px 12px;
+      text-align: center;
+    }
+
+    .pm-stat-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+
+    .pm-stat-value {
+      font-size: 20px;
+      font-weight: 900;
+      color: var(--navy);
+      margin-top: 4px;
+    }
+
+    .pm-stat-value.green { color: var(--green); }
+    .pm-stat-value.red { color: var(--red); }
+
+    .big-caisse-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .big-caisse-card {
+      border-radius: 8px;
+      padding: 20px 16px;
+      text-align: center;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.14);
+    }
+
+    .big-caisse-card.entrees {
+      background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+      border: 2px solid #86efac;
+    }
+
+    .big-caisse-card.sorties {
+      background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+      border: 2px solid #fca5a5;
+    }
+
+    .big-caisse-card.solde {
+      background: linear-gradient(135deg, #0284c7 0%, #000099 100%);
+      border: 2px solid #93c5fd;
+    }
+
+    .big-caisse-label {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      opacity: 0.95;
+    }
+
+    .big-caisse-value {
+      font-size: 30px;
+      font-weight: 900;
+      margin: 8px 0 4px;
+      line-height: 1.1;
+    }
+
+    .big-caisse-sub {
+      font-size: 11px;
+      font-weight: 600;
+      opacity: 0.9;
+    }
+
+    @media (max-width: 900px) {
+      .pm-summary-strip, .big-caisse-grid { grid-template-columns: 1fr; }
+    }
+
+
+    /* === AJOUTS UX ZERO FRICTION (DIGI-SCHOOL) === */
+    .zf-banner {
+      background: #eff6ff;
+      border: 1.5px solid #93c5fd;
+      border-left: 5px solid var(--navy);
+      border-radius: 6px;
+      padding: 8px 12px;
+      margin-bottom: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+    }
+    .zf-banner-title { font-weight: 900; color: var(--navy); font-size: 13px; }
+    .zf-banner-guide { color: #1e293b; font-weight: 600; }
+    .zf-legend-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      font-size: 11px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 6px 10px;
+    }
+    .zf-pill-vert { background: #dcfce7; color: #166534; padding: 2px 7px; border-radius: 999px; border: 1px solid #86efac; }
+    .zf-pill-orange { background: #fef3c7; color: #92400e; padding: 2px 7px; border-radius: 999px; border: 1px solid #fcd34d; }
+    .zf-pill-rouge { background: #fee2e2; color: #991b1b; padding: 2px 7px; border-radius: 999px; border: 1px solid #fca5a5; }
+    .zf-pill-gris { background: #f1f5f9; color: #475569; padding: 2px 7px; border-radius: 999px; border: 1px solid #cbd5e1; }
+    .field-help {
+      grid-column: 1 / -1;
+      font-size: 10.5px;
+      font-weight: 600;
+      color: #475569;
+      margin-top: -5px;
+      margin-bottom: 4px;
+      padding-left: 2px;
+    }
+    .zf-journal-card {
+      margin-top: 14px;
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 10px 12px;
+    }
+    .zf-journal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .zf-journal-list {
+      list-style: none;
+      font-size: 11.5px;
+      line-height: 1.5;
+      max-height: 140px;
+      overflow-y: auto;
+    }
+    .zf-journal-list li {
+      padding: 3px 6px;
+      border-bottom: 1px dashed #e2e8f0;
+      display: flex;
+      gap: 6px;
+      align-items: baseline;
+    }
+    .zf-confirm-box {
+      background: #f8fafc;
+      border: 1.5px solid var(--navy);
+      border-radius: 6px;
+      padding: 10px 12px;
+      margin-bottom: 10px;
+      font-size: 12.5px;
+      line-height: 1.6;
+    }
+    .zf-guide-box {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 12px 14px;
+      margin-top: 12px;
+      font-size: 12px;
+      line-height: 1.55;
+    }
+    .zf-guide-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 8px;
+    }
+    @media (max-width: 900px) { .zf-guide-grid { grid-template-columns: 1fr; } }
+    .zf-guide-col {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 5px;
+      padding: 8px 10px;
+    }
+    .zf-guide-col h4 { color: var(--navy); font-size: 12.5px; margin-bottom: 4px; }
+
+  
+    /* === HUB STATISTIQUES COMPTABLES & ADMINISTRATIVES === */
+    .stats-toolbar {
+      background: #ffffff;
+      border: 1.5px solid #93c5fd;
+      border-radius: 6px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .stats-period-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .stats-tab-btn {
+      background: #eff6ff;
+      color: var(--navy);
+      border: 1.5px solid #93c5fd;
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .stats-tab-btn.active {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+    }
+    .stats-kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .stats-kpi-card {
+      background: #ffffff;
+      border: 1.5px solid var(--border);
+      border-top: 4px solid var(--navy);
+      border-radius: 6px;
+      padding: 12px;
+      text-align: center;
+    }
+    .stats-kpi-card.green { border-top-color: var(--green); }
+    .stats-kpi-card.red { border-top-color: var(--red); }
+    .stats-kpi-card.blue { border-top-color: #0284c7; }
+    .stats-kpi-card.orange { border-top-color: var(--orange); }
+    .stats-kpi-label { font-size: 11px; font-weight: 800; color: var(--muted); text-transform: uppercase; }
+    .stats-kpi-val { font-size: 22px; font-weight: 900; color: var(--navy); margin: 4px 0; }
+    .stats-kpi-card.green .stats-kpi-val { color: var(--green); }
+    .stats-kpi-card.red .stats-kpi-val { color: var(--red); }
+    .stats-kpi-card.blue .stats-kpi-val { color: #0284c7; }
+    .stats-kpi-card.orange .stats-kpi-val { color: var(--orange); }
+    .stats-kpi-sub { font-size: 11px; font-weight: 600; color: #475569; }
+    .stats-grid-2 {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+    .stats-panel {
+      background: #ffffff;
+      border: 1.5px solid var(--border);
+      border-radius: 6px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+    }
+    .stats-panel-title {
+      color: var(--navy);
+      font-size: 14px;
+      font-weight: 900;
+      margin-bottom: 10px;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .stats-bar-row {
+      display: grid;
+      grid-template-columns: 115px 1fr 120px;
+      gap: 8px;
+      align-items: center;
+      font-size: 11.5px;
+      font-weight: 700;
+      margin-bottom: 7px;
+    }
+    .stats-bar-track {
+      height: 18px;
+      background: #f1f5f9;
+      border-radius: 4px;
+      overflow: hidden;
+      display: flex;
+      border: 1px solid #cbd5e1;
+    }
+    .stats-bar-paye { background: var(--green); height: 100%; }
+    .stats-bar-impaye { background: var(--red); height: 100%; }
+    @media (max-width: 960px) {
+      .stats-kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      .stats-grid-2 { grid-template-columns: 1fr; }
+    }
+
+  
+    /* === ADAPTATION PETITS ÉCRANS (MOBILE / TABLETTE / TREBEDIT) === */
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    @media (max-width: 900px) {
+      .top-banner {
+        padding: 8px 10px;
+        gap: 8px;
+      }
+      .top-banner > div:last-child {
+        width: 100%;
+        gap: 6px !important;
+        overflow-x: auto;
+        flex-wrap: nowrap !important;
+        padding-bottom: 4px;
+        -webkit-overflow-scrolling: touch;
+      }
+      .top-banner .mode-pill,
+      .top-banner .live-pill,
+      .top-banner .pill-btn,
+      .top-banner .btn-blue {
+        flex-shrink: 0;
+        font-size: 11px;
+        padding: 5px 8px;
+      }
+      .brand-logo {
+        width: 42px;
+        height: 42px;
+        font-size: 9px;
+      }
+      .brand-logo strong { font-size: 13px; }
+      .brand-title { font-size: 16px; }
+      .page-title { font-size: 18px; margin-bottom: 8px; }
+      .main-content { padding: 10px 10px 18px; }
+      .action-bar {
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        gap: 6px;
+        padding: 6px 8px;
+        -webkit-overflow-scrolling: touch;
+      }
+      .pill-btn {
+        flex-shrink: 0;
+        font-size: 11.5px;
+        padding: 5px 11px;
+      }
+      .form-row {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+      .bulletin-input-num {
+        width: 68px;
+      }
+      .famille-amounts input {
+        width: 100%;
+        text-align: left;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .lock-body { padding: 14px 12px 16px; }
+      .lock-title { font-size: 22px; }
+      .lock-logo-box { width: 112px; height: 112px; }
+      .auth-body { padding: 14px 12px 18px; }
+      .auth-heading { font-size: 18px; }
+      .auth-actions { min-width: 100%; }
+      .workspace {
+        flex-direction: column;
+        min-height: auto;
+      }
+      .sidebar {
+        width: 100%;
+        flex-direction: row;
+        overflow-x: auto;
+        border-right: none;
+        border-bottom: 2px solid #5aa3ef;
+        position: sticky;
+        top: 0;
+        z-index: 30;
+        -webkit-overflow-scrolling: touch;
+      }
+      .nav-list {
+        display: flex;
+        flex-direction: row;
+      }
+      .nav-item {
+        border-bottom: none;
+        border-right: 1px solid rgba(255, 255, 255, 0.25);
+        white-space: nowrap;
+        padding: 9px 10px;
+        font-size: 11px;
+        gap: 6px;
+      }
+      .nav-icon { font-size: 14px; width: auto; }
+      .filter-bar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 6px;
+        padding: 8px;
+      }
+      .filter-bar input,
+      .filter-bar select,
+      .filter-bar button {
+        width: 100%;
+        min-height: 38px;
+      }
+      table { font-size: 11px; }
+      th, td { padding: 6px 7px; }
+      .kpi-val { font-size: 20px; }
+      .big-caisse-value { font-size: 22px; }
+      .zf-legend-strip {
+        gap: 5px;
+        font-size: 10.5px;
+      }
+      .zf-legend-strip button {
+        margin-left: 0 !important;
+        width: 100%;
+      }
+      .bottom-legal-bar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 6px;
+        padding: 8px;
+      }
+      .btn-consult-classe { width: 100%; text-align: center; }
+      .legal-banner { min-width: 0; font-size: 10px; }
+      .modal-box {
+        padding: 12px;
+        max-height: 92vh;
+      }
+      .modal-actions {
+        flex-direction: column-reverse;
+      }
+      .modal-actions button { width: 100%; }
+    }
+
   </style>
 </head>
 <body>
@@ -640,6 +1111,7 @@
           <li class="nav-item" data-page="scolarite"><span class="nav-icon">💵</span><span>SCOLARITE ET PAIEMENT</span></li>
           <li class="nav-item" data-page="inscription"><span class="nav-icon">📝</span><span>INSCRIPTION</span></li>
           <li class="nav-item" data-page="caisse" id="nav-caisse"><span class="nav-icon">💰</span><span>CAISSE</span></li>
+          <li class="nav-item" data-page="statistiques" id="nav-statistiques"><span class="nav-icon">📊</span><span>STATISTIQUES</span></li>
           <li class="nav-item" data-page="utilisateurs"><span class="nav-icon">🔑</span><span>UTILISATEURS &amp; MDP</span></li>
           <li class="nav-item" data-page="archives"><span class="nav-icon">📁</span><span>ARCHIVES</span></li>
           <li class="nav-item" data-page="fin-annee"><span class="nav-icon">🗓️</span><span>FIN DE L'ANNEE</span></li>
@@ -654,8 +1126,20 @@
       <main class="main-content">
         <div id="role-permission-banner" class="role-banner-note hidden"></div>
 
+        <div class="zf-legend-strip" id="zf-legend-strip">
+          <span>Repères couleur :</span>
+          <span class="zf-pill-vert">🟢 Vert : payé / validé / OK</span>
+          <span class="zf-pill-orange">🟠 Orange : partiel / rappel / brouillon</span>
+          <span class="zf-pill-rouge">🔴 Rouge : impayé / erreur / bloqué</span>
+          <span class="zf-pill-gris">⚪ Gris : case manquante</span>
+          <button class="btn-mini-edit" type="button" onclick="openDerniereActionModal()" style="margin-left:auto;">🕒 Dernière action / Que s'est-il passé ?</button>
+          <button class="btn-mini-edit" type="button" onclick="switchPage('apropos'); setTimeout(()=>document.getElementById('zf-guide-operateur')?.scrollIntoView({behavior:'smooth'}),80);">📖 Guide Zéro Friction</button>
+        </div>
+
+
         <section id="page-accueil" class="page-view">
           <h1 class="page-title">BIENVENUE DANS DIGI-SCHOOL</h1>
+          <div class="zf-banner"><span class="zf-banner-title">📍 Accueil → Tableau de bord</span><span class="zf-banner-guide">Regardez les couleurs : 🟢 tout est OK, 🟠 partiel, 🔴 impayé. Cliquez à gauche pour agir.</span></div>
           <div class="dash-layout">
             <div>
               <div class="chart-card">
@@ -710,6 +1194,7 @@
 
         <section id="page-eleves" class="page-view hidden">
           <h1 class="page-title">Gestion des élèves</h1>
+          <div class="zf-banner"><span class="zf-banner-title">📍 Élèves → Liste & Fiches</span><span class="zf-banner-guide">Étape 1 : cherchez le nom ou la classe. Étape 2 : cliquez sur la ligne. Étape 3 : modifiez ou imprimez.</span></div>
           <div class="action-bar">
             <button class="pill-btn mutate-control" type="button" onclick="openEleveModal()">Ajouter un élève</button>
             <button class="pill-btn mutate-control" type="button" onclick="editSelectedEleve()">Modifier un élève</button>
@@ -826,6 +1311,7 @@
 
         <section id="page-bulletin" class="page-view hidden">
           <h1 class="page-title">BULLETIN DE NOTES</h1>
+          <div class="zf-banner"><span class="zf-banner-title">📍 Bulletins → Notes & Moyennes</span><span class="zf-banner-guide">Étape 1 : classe & élève. Étape 2 : notes /20. Étape 3 : vérifiez la moyenne puis enregistrez.</span></div>
           <div class="action-bar">
             <button class="pill-btn mutate-control" type="button" onclick="saveCurrentBulletin()">Enregistrer le bulletin ✓</button>
             <button class="pill-btn" type="button" onclick="printBulletinReport()">Imprimer le bulletin 🖨️</button>
@@ -892,6 +1378,7 @@
 
         <section id="page-scolarite" class="page-view hidden">
           <h1 class="page-title">SCOLARITE ET PAIEMENT</h1>
+          <div class="zf-banner"><span class="zf-banner-title">📍 Caisse → Encaisser une scolarité</span><span class="zf-banner-guide">Étape 1 : choisissez l'élève. Étape 2 : tapez le montant (chiffres seuls). Étape 3 : confirmez et imprimez le reçu 80 mm.</span></div>
           <div class="action-bar">
             <button class="pill-btn payment-control mutate-control" type="button" onclick="focusPaymentForm()">Nouveau +</button>
             <button class="pill-btn payment-control mutate-control" type="button" onclick="openEditSelectedStudentLastPayment()">Modifier paiement ✏️</button>
@@ -903,6 +1390,7 @@
             <button class="pill-btn" type="button" onclick="printRapport('reliquat')">Rapport par moi des élèves avec un reliquat +</button>
             <button class="pill-btn payment-control" type="button" onclick="openFamillesPage()">Paiement des familles +</button>
             <button class="pill-btn" type="button" onclick="printThermal80mmPayment()">Reçu 80mm 🧾</button>
+            <button class="pill-btn" type="button" onclick="scrollToPaiementsParMois()">Suivi par mois 📅</button>
             <button class="pill-btn" type="button" onclick="printScolariteReport()">Imprimer + 🖨️</button>
           </div>
 
@@ -935,7 +1423,7 @@
               <div class="form-row"><label for="pay-classe">CLASSES</label><input id="pay-classe" type="text" readonly /></div>
               <div class="form-row"><label for="pay-date">DATE_PAIEMENT</label><input id="pay-date" type="date" /></div>
               <div class="form-row"><label for="pay-devait">MONTANT MENSUEL (1 MOIS)</label><input id="pay-devait" type="number" step="0.01" value="0" oninput="updatePaymentAllocationPreview()" /></div>
-              <div class="form-row"><label for="pay-apayer">A PAYEZ</label><input id="pay-apayer" type="number" step="0.01" value="0" oninput="updatePaymentAllocationPreview()" /></div>
+              <div class="form-row"><label for="pay-apayer">A PAYEZ</label><input id="pay-apayer" type="number" step="0.01" value="0" oninput="updatePaymentAllocationPreview()" /><div class="field-help">Chiffres uniquement, sans espace ni FCFA (ex. : 25000).</div></div>
               <div class="form-row">
                 <label for="pay-mois">Mois de départ :</label>
                 <select id="pay-mois" onchange="updatePaymentAllocationPreview()">
@@ -948,6 +1436,87 @@
               <div id="pay-alloc-preview" class="alloc-preview-box">Répartition automatique plafonnée par mois.</div>
               <button id="btn-valider-paiement" class="btn-validate payment-control mutate-control" type="submit">Valider ✓</button>
             </form>
+          </div>
+
+          <!-- SOUS-MODULE : PAIEMENTS PAR MOIS -->
+          <div id="submodule-paiements-mois" class="submodule-box">
+            <div class="submodule-header">
+              <div class="submodule-title">📅 Sous-module : Paiements par mois &amp; États</div>
+              <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
+                <label for="pm-mois-select" style="font-weight:800; font-size:13px; color:var(--navy);">Mois :</label>
+                <select id="pm-mois-select" onchange="renderPaiementsParMois()" style="padding:6px 10px; border:1.5px solid #2563eb; border-radius:4px; font-weight:700;">
+                  <option value="Octobre">Octobre</option>
+                  <option value="Novembre">Novembre</option>
+                  <option value="Décembre" selected>Décembre</option>
+                  <option value="Janvier">Janvier</option>
+                  <option value="Février">Février</option>
+                  <option value="Mars">Mars</option>
+                  <option value="Avril">Avril</option>
+                  <option value="Mai">Mai</option>
+                  <option value="Juin">Juin</option>
+                </select>
+                <label for="pm-classe-filter" style="font-weight:800; font-size:13px; color:var(--navy);">Classe :</label>
+                <select id="pm-classe-filter" onchange="renderPaiementsParMois()" style="padding:6px 10px; border:1px solid #94a3b8; border-radius:4px; font-weight:600;"></select>
+                <button class="btn-green" type="button" onclick="printPaiementsMoisReport()">Imprimer état payés 🖨️</button>
+                <button class="btn-orange" type="button" onclick="printNonPayesMoisReport()">Imprimer non payés 🖨️</button>
+              </div>
+            </div>
+
+            <div class="pm-summary-strip">
+              <div class="pm-stat-card">
+                <div class="pm-stat-label">Mois sélectionné</div>
+                <div class="pm-stat-value" id="pm-stat-mois">Décembre</div>
+              </div>
+              <div class="pm-stat-card">
+                <div class="pm-stat-label">Élèves ayant payé</div>
+                <div class="pm-stat-value green" id="pm-stat-count">0 / 0</div>
+              </div>
+              <div class="pm-stat-card">
+                <div class="pm-stat-label">Total encaissé (mois)</div>
+                <div class="pm-stat-value green" id="pm-stat-total">0 FCFA</div>
+              </div>
+              <div class="pm-stat-card">
+                <div class="pm-stat-label">Élèves restant à payer</div>
+                <div class="pm-stat-value red" id="pm-stat-impayes">0</div>
+              </div>
+            </div>
+
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>DATE PAIEMENT</th>
+                    <th>MATRICULE</th>
+                    <th>NOM &amp; PRÉNOM</th>
+                    <th>CLASSE</th>
+                    <th>MOIS</th>
+                    <th>MONTANT PAYÉ</th>
+                    <th>RESTE DU MOIS</th>
+                    <th>STATUT</th>
+                  </tr>
+                </thead>
+                <tbody id="tbody-paiements-mois"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- GRANDES CASES EN BAS : SOMME DES ENTRÉES, SORTIES ET SOLDE -->
+          <div class="big-caisse-grid">
+            <div class="big-caisse-card entrees">
+              <div class="big-caisse-label">Somme des Entrées</div>
+              <div class="big-caisse-value" id="scol-big-entrees">0 FCFA</div>
+              <div class="big-caisse-sub">Scolarité + Inscriptions + Autres entrées</div>
+            </div>
+            <div class="big-caisse-card sorties">
+              <div class="big-caisse-label">Somme des Sorties</div>
+              <div class="big-caisse-value" id="scol-big-sorties">0 FCFA</div>
+              <div class="big-caisse-sub">Total des dépenses enregistrées</div>
+            </div>
+            <div class="big-caisse-card solde">
+              <div class="big-caisse-label">Solde</div>
+              <div class="big-caisse-value" id="scol-big-solde">0 FCFA</div>
+              <div class="big-caisse-sub">Entrées − Sorties</div>
+            </div>
           </div>
         </section>
 
@@ -996,6 +1565,7 @@
 
         <section id="page-inscription" class="page-view hidden">
           <h1 class="page-title">GESTION DES INSCRIPTIONS</h1>
+          <div class="zf-banner"><span class="zf-banner-title">📍 Inscription → Nouvel élève / Famille</span><span class="zf-banner-guide">Étape 1 : saisissez la famille ou la classe. Étape 2 : vérifiez les aides sous les cases. Étape 3 : validez 1 fois.</span></div>
           <div class="action-bar">
             <button class="pill-btn mutate-control" type="button" onclick="resetInscriptionForm()">Nouvelle inscription +</button>
             <button class="pill-btn mutate-control" type="button" onclick="openEditSelectedInscriptionModal()">Modifier inscription ✏️</button>
@@ -1027,15 +1597,15 @@
               </div>
               <div class="form-row"><label for="insc-type">TYPE</label><select id="insc-type"><option value="Nouvelle inscription">Nouvelle inscription</option><option value="Réinscription">Réinscription</option></select></div>
               <div class="form-row"><label for="insc-classe">CLASSE (ID_NIVEAU)</label><select id="insc-classe" onchange="applyClassFeesToInscription()"></select></div>
-              <div class="form-row"><label for="insc-mat">MATRICULE</label><input id="insc-mat" type="text" required /></div>
-              <div class="form-row"><label for="insc-nom">NOM</label><input id="insc-nom" type="text" required /></div>
+              <div class="form-row"><label for="insc-mat">MATRICULE</label><input id="insc-mat" type="text" required /><div class="field-help">Ex. : 2026-0045 (code unique de l'élève).</div></div>
+              <div class="form-row"><label for="insc-nom">NOM</label><input id="insc-nom" type="text" required /><div class="field-help">Ex. : MBOUSSI (en majuscules, sans faute).</div></div>
               <div class="form-row"><label for="insc-prenom">PRENOM</label><input id="insc-prenom" type="text" required /></div>
               <div class="form-row"><label for="insc-sexe">SEXE</label><select id="insc-sexe"><option value="M">M (Garçon)</option><option value="F">F (Fille)</option></select></div>
               <div class="form-row"><label for="insc-ddn">DATE NAISSANCE</label><input id="insc-ddn" type="date" /></div>
               <div class="form-row"><label for="insc-ldn">LIEU NAISSANCE</label><input id="insc-ldn" type="text" /></div>
               <div class="form-row"><label for="insc-adresse">ADRESSE</label><input id="insc-adresse" type="text" /></div>
               <div class="form-row"><label for="insc-tuteur">TUTEUR</label><input id="insc-tuteur" type="text" /></div>
-              <div class="form-row"><label for="insc-numtut">NUM_TUTEUR</label><input id="insc-numtut" type="text" /></div>
+              <div class="form-row"><label for="insc-numtut">NUM_TUTEUR</label><input id="insc-numtut" type="text" /><div class="field-help">Ex. : 242 06 874 24 59 (indicatif + numéro WhatsApp).</div></div>
               <div class="form-row"><label for="insc-frais-insc">FRAIS INSCRIPTION</label><input id="insc-frais-insc" type="number" min="0" value="0" required /></div>
               <div class="form-row"><label for="insc-frais-base">FRAIS DE PAIEMENT</label><input id="insc-frais-base" type="number" min="0" value="0" oninput="computeInscriptionNet()" /></div>
               <div class="form-row"><label for="insc-reduction">REDUCTION (FCFA)</label><input id="insc-reduction" type="number" min="0" value="0" oninput="computeInscriptionNet()" /></div>
@@ -1047,6 +1617,7 @@
 
         <section id="page-caisse" class="page-view hidden">
           <h1 class="page-title">GESTION DE LA CAISSE</h1>
+          <div class="zf-banner"><span class="zf-banner-title">📍 Caisse → Entrées, Sorties & Solde</span><span class="zf-banner-guide">Vérifiez toujours le motif et la date. Règle d'or : ne supprimez jamais un paiement sans motif.</span></div>
           <div class="action-bar" style="justify-content:flex-end;">
             <button class="pill-btn" type="button" onclick="printEntreesReport()">Imprimer les entrées de caisse 🖨️</button>
             <button class="pill-btn" type="button" onclick="printSortiesReport()">Imprimer le Rapport des sortie de caisse 🖨️</button>
@@ -1125,6 +1696,114 @@
               </thead>
               <tbody id="tbody-sorties"></tbody>
             </table>
+          </div>
+        </section>
+
+        
+        <section id="page-statistiques" class="page-view hidden">
+          <h1 class="page-title">STATISTIQUES — REPÈRE COMPTABLE &amp; ADMINISTRATIF</h1>
+          <div class="zf-banner">
+            <span class="zf-banner-title">📍 Statistiques → Pilotage Année / Trimestre / Mois</span>
+            <span class="zf-banner-guide">Vue consolidée : payés, impayés (dès le 1er), entrées, sorties, solde, taux de recouvrement, effectifs &amp; export CSV/Impression.</span>
+          </div>
+
+          <div class="stats-toolbar">
+            <div class="stats-period-tabs" id="stats-period-tabs">
+              <button type="button" class="stats-tab-btn active" data-gran="annee" onclick="setStatsGranularity('annee')">📅 Année scolaire</button>
+              <button type="button" class="stats-tab-btn" data-gran="trimestre" onclick="setStatsGranularity('trimestre')">🗂️ Trimestre</button>
+              <button type="button" class="stats-tab-btn" data-gran="mois" onclick="setStatsGranularity('mois')">📆 Mois</button>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
+              <select id="stats-trimestre-select" class="hidden" onchange="renderStatistiques()" style="padding:5px 8px; border:1px solid #94a3b8; border-radius:4px; font-weight:700;">
+                <option value="T1">T1 — Oct, Nov, Déc</option>
+                <option value="T2">T2 — Jan, Fév, Mars</option>
+                <option value="T3">T3 — Avril, Mai, Juin</option>
+              </select>
+              <select id="stats-mois-select" class="hidden" onchange="renderStatistiques()" style="padding:5px 8px; border:1px solid #94a3b8; border-radius:4px; font-weight:700;">
+                <option value="OCT">Octobre</option><option value="NOV">Novembre</option><option value="DEC" selected>Décembre</option>
+                <option value="JAN">Janvier</option><option value="FEV">Février</option><option value="MARS">Mars</option>
+                <option value="AVRIL">Avril</option><option value="MAI">Mai</option><option value="JUIN">Juin</option>
+              </select>
+              <select id="stats-classe-select" onchange="renderStatistiques()" style="padding:5px 8px; border:1px solid #94a3b8; border-radius:4px; font-weight:700;">
+                <option value="">Toutes les classes</option>
+              </select>
+              <button type="button" class="btn-blue" onclick="exportStatistiquesCsv()">Exporter CSV 📊</button>
+              <button type="button" class="btn-green" onclick="printStatistiquesReport()">Imprimer rapport 🖨️</button>
+            </div>
+          </div>
+
+          <div class="stats-kpi-grid">
+            <div class="stats-kpi-card green">
+              <div class="stats-kpi-label">Total Payé (Scolarité)</div>
+              <div class="stats-kpi-val" id="st-total-paye">0 FCFA</div>
+              <div class="stats-kpi-sub" id="st-sub-paye">0 règlement(s)</div>
+            </div>
+            <div class="stats-kpi-card red">
+              <div class="stats-kpi-label">Total Impayés (Exigible)</div>
+              <div class="stats-kpi-val" id="st-total-impaye">0 FCFA</div>
+              <div class="stats-kpi-sub" id="st-sub-impaye">0 élève(s) en retard</div>
+            </div>
+            <div class="stats-kpi-card blue">
+              <div class="stats-kpi-label">Entrées Caisse (Global)</div>
+              <div class="stats-kpi-val" id="st-total-entrees">0 FCFA</div>
+              <div class="stats-kpi-sub" id="st-sub-sorties">Sorties : 0 FCFA</div>
+            </div>
+            <div class="stats-kpi-card orange">
+              <div class="stats-kpi-label">Solde Net &amp; Recouvrement</div>
+              <div class="stats-kpi-val" id="st-solde-net">0 FCFA</div>
+              <div class="stats-kpi-sub" id="st-taux-rec">Taux : 0%</div>
+            </div>
+          </div>
+
+          <div class="stats-grid-2">
+            <div class="stats-panel">
+              <div class="stats-panel-title">
+                <span>📊 Payés vs Impayés par Mois scolaire</span>
+                <span style="font-size:11px; color:#15803d;">■ Payé &nbsp; <span style="color:#dc2626;">■ Impayé</span></span>
+              </div>
+              <div id="stats-monthly-bars"></div>
+            </div>
+
+            <div class="stats-panel">
+              <div class="stats-panel-title">
+                <span>🏛️ Synthèse Administrative &amp; Effectifs</span>
+                <span id="st-period-badge" class="badge-role">Année</span>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead><tr><th>Indicateur</th><th>Valeur</th></tr></thead>
+                  <tbody id="tbody-stats-admin"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="stats-panel">
+            <div class="stats-panel-title">
+              <span>🗂️ Tableau Comptable par Trimestre (T1, T2, T3)</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Trimestre</th><th>Mois</th><th>Attendu</th><th>Payé</th><th>Impayé</th><th>Taux</th></tr>
+                </thead>
+                <tbody id="tbody-stats-trimestres"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="stats-panel">
+            <div class="stats-panel-title">
+              <span>🏫 Tableau Comptable &amp; Administratif par Classe</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Classe</th><th>Effectif</th><th>À jour</th><th>En retard</th><th>Attendu</th><th>Payé</th><th>Impayé</th><th>Taux</th></tr>
+                </thead>
+                <tbody id="tbody-stats-classes"></tbody>
+              </table>
+            </div>
           </div>
         </section>
 
@@ -1217,6 +1896,37 @@
               <button class="btn-blue" type="button" onclick="openAuthScreen()">paramètres</button>
             </div>
           </div>
+
+          <div class="zf-guide-box" id="zf-guide-operateur">
+            <h3 style="color:var(--navy); margin-bottom:6px;">📖 DIGI-SCHOOL — Guide opérateur « Zéro friction » (prêt à imprimer)</h3>
+            <p><strong>En 3 lignes :</strong> Un dossier = un élève • Regardez la couleur et le message après chaque clic • En cas de doute, n'effacez rien et appelez l'administrateur.</p>
+            <div class="zf-guide-grid">
+              <div class="zf-guide-col">
+                <h4>1. Codes couleur « feu tricolore »</h4>
+                <p>🟢 <strong>Vert</strong> : payé / validé / OK &nbsp;|&nbsp; 🟠 <strong>Orange</strong> : partiel / rappel<br/>🔴 <strong>Rouge</strong> : impayé / erreur / bloqué &nbsp;|&nbsp; ⚪ <strong>Gris</strong> : case manquante</p>
+              </div>
+              <div class="zf-guide-col">
+                <h4>2. Règle d'or &amp; Pannes rapides</h4>
+                <p>• <strong>Rien ne se passe</strong> : attendez 3 s, cliquez 1 fois.<br/>• <strong>Ne débranchez jamais</strong> la clé USB/câble pendant une sauvegarde.</p>
+              </div>
+              <div class="zf-guide-col">
+                <h4>3. Reçu 80 mm (anti-litige)</h4>
+                <p>Contient : N° reçu unique, détail des mois (Oct–Juin), total annuel, déjà payé, reste exact, caissier, date et heure.</p>
+              </div>
+              <div class="zf-guide-col">
+                <h4>4. Rôles &amp; Accès</h4>
+                <p>Super Admin / Promoteur : tout • Directeur : pédagogique • Gestionnaire : caisse &amp; reçus • Enseignant : notes.</p>
+              </div>
+            </div>
+            <div class="zf-journal-card">
+              <div class="zf-journal-head">
+                <strong style="color:var(--navy);">🕒 Journal « Que s'est-il passé ? » (Dernières actions)</strong>
+                <button class="btn-mini-edit" type="button" onclick="renderActivityJournal()">Actualiser</button>
+              </div>
+              <ul class="zf-journal-list" id="zf-journal-list"></ul>
+            </div>
+          </div>
+
         </section>
       </main>
     </div>
@@ -1252,6 +1962,7 @@
     const MONTH_INDEX_BY_CALENDAR = {
       9: 1, 10: 2, 11: 3, 0: 4, 1: 5, 2: 6, 3: 7, 4: 8, 5: 9
     };
+    const BILLING_START_DAY = 1; // Exigible dès le 1er jour de chaque mois
 
     const defaultState = {
       connectionMode: "Supabase (oawgujewloglxovtpchf)",
@@ -1719,11 +2430,275 @@
         recalculateNotesCount();
         lastSerialized = JSON.stringify(state);
         localStorage.setItem(STORAGE_KEY, lastSerialized);
-        renderAll();
+    
+    renderAll();
       } catch (err) {
         console.error("Lecture Supabase impossible :", err);
       }
     }
+
+    let statsGranularity = "annee";
+    const TRIMESTRES = {
+      T1: { label: "Trimestre 1", codes: ["OCT", "NOV", "DEC"], monthsLabel: "Oct, Nov, Déc" },
+      T2: { label: "Trimestre 2", codes: ["JAN", "FEV", "MARS"], monthsLabel: "Jan, Fév, Mars" },
+      T3: { label: "Trimestre 3", codes: ["AVRIL", "MAI", "JUIN"], monthsLabel: "Avril, Mai, Juin" }
+    };
+
+    function setStatsGranularity(gran) {
+      statsGranularity = gran;
+      document.querySelectorAll(".stats-tab-btn").forEach((b) => b.classList.toggle("active", b.dataset.gran === gran));
+      document.getElementById("stats-trimestre-select")?.classList.toggle("hidden", gran !== "trimestre");
+      document.getElementById("stats-mois-select")?.classList.toggle("hidden", gran !== "mois");
+      renderStatistiques();
+    }
+
+    function getActivePeriodMonthCodes() {
+      const now = new Date();
+      const elapsed = getElapsedSchoolMonthsCount(now);
+      if (statsGranularity === "mois") {
+        const mCode = document.getElementById("stats-mois-select")?.value || "DEC";
+        return [mCode];
+      }
+      if (statsGranularity === "trimestre") {
+        const tKey = document.getElementById("stats-trimestre-select")?.value || "T1";
+        const tCodes = TRIMESTRES[tKey]?.codes || MONTHS;
+        const elapsedCodes = MONTHS.slice(0, Math.max(1, elapsed));
+        const inter = tCodes.filter((c) => elapsedCodes.includes(c));
+        return inter.length ? inter : tCodes;
+      }
+      return MONTHS.slice(0, Math.max(1, elapsed));
+    }
+
+    function computeStudentPeriodStats(el, codes, clsFilter) {
+      if (clsFilter && el.idNiveau !== clsFilter) return null;
+      const monthly = getStudentMonthlyFee(el);
+      const expected = monthly * codes.length;
+      const paid = state.paiements
+        .filter((p) => p.matricule === el.matricule && codes.includes(p.moisCode))
+        .reduce((s, p) => s + Number(p.aPayez || 0), 0);
+      const unpaid = Math.max(0, expected - paid);
+      return { expected, paid, unpaid };
+    }
+
+    function renderStatistiques() {
+      const clsSel = document.getElementById("stats-classe-select");
+      if (!clsSel) return;
+
+      const prevCls = clsSel.value;
+      const classes = [...new Set([
+        ...state.classesFrais.map((c) => c.code),
+        ...state.eleves.map((e) => e.idNiveau).filter(Boolean)
+      ])].sort((a, b) => compareIdAsc(a, b));
+      clsSel.innerHTML = `<option value="">Toutes les classes</option>` +
+        classes.map((c) => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join("");
+      if (prevCls && classes.includes(prevCls)) clsSel.value = prevCls;
+
+      const clsFilter = clsSel.value || "";
+      const codes = getActivePeriodMonthCodes();
+      const students = state.eleves.filter((e) => !clsFilter || e.idNiveau === clsFilter);
+
+      let totalExpected = 0, totalPaid = 0, totalUnpaid = 0, lateCount = 0;
+      students.forEach((el) => {
+        const st = computeStudentPeriodStats(el, codes, clsFilter);
+        if (!st) return;
+        totalExpected += st.expected;
+        totalPaid += st.paid;
+        totalUnpaid += st.unpaid;
+        if (st.unpaid > 0) lateCount += 1;
+      });
+
+      const { sommeEntrees, sommeSorties, soldeCaisse } = getCaisseTotals();
+      const tauxRec = totalExpected > 0 ? Math.min(100, Math.round((totalPaid / totalExpected) * 100)) : 0;
+
+      document.getElementById("st-total-paye").textContent = `${totalPaid.toLocaleString("fr-FR")} FCFA`;
+      document.getElementById("st-sub-paye").textContent = `${state.paiements.filter((p) => codes.includes(p.moisCode)).length} règlement(s)`;
+      document.getElementById("st-total-impaye").textContent = `${totalUnpaid.toLocaleString("fr-FR")} FCFA`;
+      document.getElementById("st-sub-impaye").textContent = `${lateCount} élève(s) en retard`;
+      document.getElementById("st-total-entrees").textContent = `${sommeEntrees.toLocaleString("fr-FR")} FCFA`;
+      document.getElementById("st-sub-sorties").textContent = `Sorties : ${sommeSorties.toLocaleString("fr-FR")} FCFA`;
+      document.getElementById("st-solde-net").textContent = `${soldeCaisse.toLocaleString("fr-FR")} FCFA`;
+      document.getElementById("st-taux-rec").textContent = `Taux : ${tauxRec}%`;
+
+      const badge = document.getElementById("st-period-badge");
+      if (badge) {
+        badge.textContent = statsGranularity === "mois"
+          ? `Mois (${codes[0]})`
+          : (statsGranularity === "trimestre" ? (document.getElementById("stats-trimestre-select")?.value || "T1") : "Année");
+      }
+
+      // Barres mensuelles Payé vs Impayé
+      const barsEl = document.getElementById("stats-monthly-bars");
+      if (barsEl) {
+        const monthlyRows = MONTHS.map((code, idx) => {
+          let exp = 0, paid = 0;
+          students.forEach((el) => {
+            const mFee = getStudentMonthlyFee(el);
+            exp += mFee;
+            paid += state.paiements
+              .filter((p) => p.matricule === el.matricule && p.moisCode === code)
+              .reduce((s, p) => s + Number(p.aPayez || 0), 0);
+          });
+          return { code, label: LONG_MONTHS[idx], exp, paid, unp: Math.max(0, exp - paid) };
+        });
+        const maxM = Math.max(1, ...monthlyRows.map((r) => r.exp));
+        barsEl.innerHTML = monthlyRows.map((r) => {
+          const pPct = Math.min(100, Math.round((r.paid / maxM) * 100));
+          const uPct = Math.min(100 - pPct, Math.round((r.unp / maxM) * 100));
+          return `
+            <div class="stats-bar-row">
+              <span>${escapeHtml(r.label)}</span>
+              <div class="stats-bar-track" title="Payé: ${r.paid} | Impayé: ${r.unp}">
+                <div class="stats-bar-paye" style="width:${pPct}%"></div>
+                <div class="stats-bar-impaye" style="width:${uPct}%"></div>
+              </div>
+              <span style="text-align:right;">${r.paid.toLocaleString("fr-FR")} / ${r.unp.toLocaleString("fr-FR")}</span>
+            </div>`;
+        }).join("");
+      }
+
+      // Synthèse administrative
+      const adminBody = document.getElementById("tbody-stats-admin");
+      if (adminBody) {
+        const filles = students.filter((e) => e.sexe === "F").length;
+        const garcons = students.filter((e) => e.sexe === "M").length;
+        const inscrCount = state.inscriptions.filter((i) => !clsFilter || i.classe === clsFilter).length;
+        const adminRows = [
+          ["Effectif élèves", `${students.length} (F: ${filles} / G: ${garcons})`],
+          ["Personnel enseignant", `${state.enseignants.length}`],
+          ["Matières affectées", `${state.matieres.filter((m) => !clsFilter || m.classe === clsFilter).length}`],
+          ["Inscriptions enregistrées", `${inscrCount}`],
+          ["Notes enregistrées", `${state.notesCount}`],
+          ["Élèves à jour / En retard", `${Math.max(0, students.length - lateCount)} / ${lateCount}`],
+          ["Solde caisse net", `${soldeCaisse.toLocaleString("fr-FR")} FCFA`]
+        ];
+        adminBody.innerHTML = adminRows.map(([k, v]) => `<tr><td><strong>${escapeHtml(k)}</strong></td><td>${escapeHtml(v)}</td></tr>`).join("");
+      }
+
+      // Trimestres
+      const trimBody = document.getElementById("tbody-stats-trimestres");
+      if (trimBody) {
+        trimBody.innerHTML = Object.entries(TRIMESTRES).map(([key, t]) => {
+          let exp = 0, paid = 0;
+          students.forEach((el) => {
+            const st = computeStudentPeriodStats(el, t.codes, clsFilter);
+            if (!st) return;
+            exp += st.expected;
+            paid += st.paid;
+          });
+          const unp = Math.max(0, exp - paid);
+          const rate = exp > 0 ? Math.round((paid / exp) * 100) : 0;
+          return `
+            <tr>
+              <td><strong>${escapeHtml(t.label)}</strong></td>
+              <td>${escapeHtml(t.monthsLabel)}</td>
+              <td>${exp.toLocaleString("fr-FR")} FCFA</td>
+              <td style="color:#15803d; font-weight:800;">${paid.toLocaleString("fr-FR")} FCFA</td>
+              <td class="${unp > 0 ? "reste-positive" : "reste-zero"}">${unp.toLocaleString("fr-FR")} FCFA</td>
+              <td><strong>${rate}%</strong></td>
+            </tr>`;
+        }).join("");
+      }
+
+      // Par classe
+      const clsBody = document.getElementById("tbody-stats-classes");
+      if (clsBody) {
+        const targetClasses = clsFilter ? [clsFilter] : classes;
+        clsBody.innerHTML = targetClasses.length ? targetClasses.map((code) => {
+          const grp = state.eleves.filter((e) => e.idNiveau === code);
+          let exp = 0, paid = 0, unp = 0, late = 0;
+          grp.forEach((el) => {
+            const st = computeStudentPeriodStats(el, codes, code);
+            if (!st) return;
+            exp += st.expected;
+            paid += st.paid;
+            unp += st.unpaid;
+            if (st.unpaid > 0) late += 1;
+          });
+          const ok = Math.max(0, grp.length - late);
+          const rate = exp > 0 ? Math.round((paid / exp) * 100) : 0;
+          return `
+            <tr>
+              <td><strong>${escapeHtml(code)}</strong></td>
+              <td>${grp.length}</td>
+              <td style="color:#15803d; font-weight:800;">${ok}</td>
+              <td style="color:#b91c1c; font-weight:800;">${late}</td>
+              <td>${exp.toLocaleString("fr-FR")} FCFA</td>
+              <td style="color:#15803d; font-weight:800;">${paid.toLocaleString("fr-FR")} FCFA</td>
+              <td class="${unp > 0 ? "reste-positive" : "reste-zero"}">${unp.toLocaleString("fr-FR")} FCFA</td>
+              <td><strong>${rate}%</strong></td>
+            </tr>`;
+        }).join("") : `<tr><td colspan="8" style="text-align:center; color:#64748b;">Aucune classe enregistrée.</td></tr>`;
+      }
+    }
+
+    function exportStatistiquesCsv() {
+      const clsFilter = document.getElementById("stats-classe-select")?.value || "";
+      const codes = getActivePeriodMonthCodes();
+      const classes = [...new Set([
+        ...state.classesFrais.map((c) => c.code),
+        ...state.eleves.map((e) => e.idNiveau).filter(Boolean)
+      ])].sort((a, b) => compareIdAsc(a, b));
+      const targetClasses = clsFilter ? [clsFilter] : classes;
+
+      const lines = [["Classe", "Effectif", "A_jour", "En_retard", "Attendu_FCFA", "Paye_FCFA", "Impaye_FCFA", "Taux_pct"].join(";")];
+      targetClasses.forEach((code) => {
+        const grp = state.eleves.filter((e) => e.idNiveau === code);
+        let exp = 0, paid = 0, unp = 0, late = 0;
+        grp.forEach((el) => {
+          const st = computeStudentPeriodStats(el, codes, code);
+          exp += st.expected; paid += st.paid; unp += st.unpaid;
+          if (st.unpaid > 0) late += 1;
+        });
+        const rate = exp > 0 ? Math.round((paid / exp) * 100) : 0;
+        lines.push([code, grp.length, Math.max(0, grp.length - late), late, exp, paid, unp, rate].join(";"));
+      });
+      const blob = new Blob(["\uFEFF" + lines.join("\n")], { type: "text/csv;charset=utf-8;" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `DIGI_SCHOOL_stats_${statsGranularity}.csv`;
+      a.click();
+    }
+
+    function printStatistiquesReport() {
+      const clsFilter = document.getElementById("stats-classe-select")?.value || "";
+      const codes = getActivePeriodMonthCodes();
+      const classes = [...new Set([
+        ...state.classesFrais.map((c) => c.code),
+        ...state.eleves.map((e) => e.idNiveau).filter(Boolean)
+      ])].sort((a, b) => compareIdAsc(a, b));
+      const targetClasses = clsFilter ? [clsFilter] : classes;
+
+      let gExp = 0, gPaid = 0, gUnp = 0;
+      const rows = targetClasses.map((code) => {
+        const grp = state.eleves.filter((e) => e.idNiveau === code);
+        let exp = 0, paid = 0, unp = 0, late = 0;
+        grp.forEach((el) => {
+          const st = computeStudentPeriodStats(el, codes, code);
+          exp += st.expected; paid += st.paid; unp += st.unpaid;
+          if (st.unpaid > 0) late += 1;
+        });
+        gExp += exp; gPaid += paid; gUnp += unp;
+        const rate = exp > 0 ? Math.round((paid / exp) * 100) : 0;
+        return [code, grp.length, `${grp.length - late} / ${late}`, `${exp} FCFA`, `${paid} FCFA`, `${unp} FCFA`, `${rate}%`];
+      });
+      const { sommeEntrees, sommeSorties, soldeCaisse } = getCaisseTotals();
+      printReport({
+        title: `Rapport Statistique Comptable & Administratif (${statsGranularity.toUpperCase()})`,
+        subtitle: `Périmètre : ${codes.join(", ")}${clsFilter ? " — Classe : " + clsFilter : " — Toutes classes"}`,
+        headers: ["Classe", "Effectif", "À jour / Retard", "Attendu", "Payé", "Impayé", "Taux"],
+        rows,
+        summary: [
+          { label: "Attendu", value: `${gExp} FCFA` },
+          { label: "Payé", value: `${gPaid} FCFA` },
+          { label: "Impayé", value: `${gUnp} FCFA` },
+          { label: "Entrées", value: `${sommeEntrees} FCFA` },
+          { label: "Sorties", value: `${sommeSorties} FCFA` },
+          { label: "Solde Net", value: `${soldeCaisse} FCFA` }
+        ]
+      });
+    }
+
+
 
     function saveState() {
       sortAllStateByIdAsc();
@@ -1861,11 +2836,45 @@
       };
     }
 
-    function getElapsedSchoolMonthsCount(refDate = new Date()) {
-      const m = refDate.getMonth();
-      if (m in MONTH_INDEX_BY_CALENDAR) return MONTH_INDEX_BY_CALENDAR[m];
-      if (m === 6 || m === 7) return 9;
-      return 1;
+    function getSchoolYearStartYear(academicYearStr = state.academicYear, refDate = new Date()) {
+      const match = String(academicYearStr || "").match(/(\d{4})/);
+      if (match) return Number(match[1]);
+      const d = refDate instanceof Date ? refDate : new Date(refDate);
+      return d.getMonth() >= 8 ? d.getFullYear() : d.getFullYear() - 1;
+    }
+
+    function getMonthCalendarKey(monthIdx, academicYearStr = state.academicYear) {
+      // monthIdx: 0=OCT, 1=NOV, 2=DEC, 3=JAN, 4=FEV, 5=MARS, 6=AVRIL, 7=MAI, 8=JUIN
+      const startYear = getSchoolYearStartYear(academicYearStr);
+      const calMonth = monthIdx <= 2 ? (monthIdx + 9) : (monthIdx - 3); // 0-indexed: OCT=9..DEC=11, JAN=0..JUIN=5
+      const year = monthIdx <= 2 ? startYear : (startYear + 1);
+      return year * 12 + calMonth;
+    }
+
+    function getElapsedSchoolMonthsCount(refDate = new Date(), billingDay = BILLING_START_DAY) {
+      const d = refDate instanceof Date ? refDate : new Date(refDate);
+      const currentKey = d.getFullYear() * 12 + d.getMonth();
+      let count = 0;
+      for (let i = 0; i < MONTHS.length; i++) {
+        const mKey = getMonthCalendarKey(i, state.academicYear);
+        // Dès qu'on passe au mois suivant (currentKey > mKey), le mois est échu / impayé si non réglé.
+        // Pour le mois courant lui-même, il devient exigible dès le jour >= billingDay (1er par défaut).
+        if (currentKey > mKey || (currentKey === mKey && d.getDate() >= billingDay)) {
+          count += 1;
+        }
+      }
+      return count;
+    }
+
+    function getMonthUnpaidStatus(monthCode, refDate = new Date()) {
+      const idx = MONTHS.indexOf(monthCode);
+      if (idx < 0) return { isDue: false, isOverdueRollover: false };
+      const d = refDate instanceof Date ? refDate : new Date(refDate);
+      const currentKey = d.getFullYear() * 12 + d.getMonth();
+      const mKey = getMonthCalendarKey(idx, state.academicYear);
+      const isOverdueRollover = currentKey > mKey;
+      const isDue = isOverdueRollover || (currentKey === mKey && d.getDate() >= BILLING_START_DAY);
+      return { isDue, isOverdueRollover };
     }
 
     function getClassConfig(code) {
@@ -1878,8 +2887,20 @@
       return Number(cfg?.fraisMensuel || 0);
     }
 
+    function getOverdueSchoolMonthsCount(refDate = new Date()) {
+      const d = refDate instanceof Date ? refDate : new Date(refDate);
+      const currentKey = d.getFullYear() * 12 + d.getMonth();
+      let count = 0;
+      for (let i = 0; i < MONTHS.length; i++) {
+        const mKey = getMonthCalendarKey(i, state.academicYear);
+        if (currentKey > mKey) count += 1;
+      }
+      return count;
+    }
+
     function computeStudentResteAuJour(el, refDate = new Date()) {
       const monthsElapsed = getElapsedSchoolMonthsCount(refDate);
+      const overdueMonthsCount = getOverdueSchoolMonthsCount(refDate);
       const monthly = getStudentMonthlyFee(el);
       const dueAuJour = monthsElapsed * monthly;
       const totalPaye = state.paiements
@@ -1887,26 +2908,40 @@
         .reduce((sum, p) => sum + Number(p.aPayez || 0), 0);
 
       const unpaidMonths = [];
+      const overdueMonths = [];
+      let totalImpayeEchus = 0;
+
       if (monthly > 0) {
-        for (let i = 0; i < monthsElapsed; i++) {
+        for (let i = 0; i < MONTHS.length; i++) {
           const mCode = MONTHS[i];
+          const st = getMonthUnpaidStatus(mCode, refDate);
+          if (!st.isOverdueRollover) continue;
           const paidM = state.paiements
             .filter((p) => p.matricule === el.matricule && p.moisCode === mCode)
             .reduce((s, p) => s + Number(p.aPayez || 0), 0);
           const dueM = Math.max(0, monthly - paidM);
           if (dueM > 0) {
-            unpaidMonths.push({ code: mCode, label: LONG_MONTHS[i], due: dueM });
+            const item = { code: mCode, label: LONG_MONTHS[i], due: dueM, overdue: true };
+            unpaidMonths.push(item);
+            overdueMonths.push(item);
+            totalImpayeEchus += dueM;
           }
         }
       }
 
+      const expectedOverdue = overdueMonthsCount * monthly;
+      const paidOverdue = Math.min(expectedOverdue, totalPaye);
+      const resteImpayes = Math.max(0, totalImpayeEchus, expectedOverdue - paidOverdue);
+
       return {
         monthsElapsed,
+        overdueMonthsCount,
         monthly,
         dueAuJour,
         totalPaye,
-        reste: Math.max(0, dueAuJour - totalPaye),
-        unpaidMonths
+        reste: resteImpayes,
+        unpaidMonths,
+        overdueMonths
       };
     }
 
@@ -2042,7 +3077,7 @@
 
       printReport({
         title: "Liste des Impayés par Classe",
-        subtitle: `Situation au ${now.toLocaleDateString("fr-FR")} (${getElapsedSchoolMonthsCount(now)} mois écoulés)${cls ? ` — Classe : ${cls}` : " — Toutes les classes"}`,
+        subtitle: `Impayés échus (hors mois en cours) au ${now.toLocaleDateString("fr-FR")} (${getOverdueSchoolMonthsCount(now)} mois échus)${cls ? ` — Classe : ${cls}` : " — Toutes les classes"}`,
         headers: ["Classe", "Matricule", "Nom & Prénom", "Mois impayés", "Dû au jour", "Total payé", "Reste impayé"],
         rows: unpaidStudents.map(({ el, info }) => [
           el.idNiveau || "-",
@@ -2548,13 +3583,14 @@
       const elvFilter = document.getElementById("filter-eleve-classe");
       const scolFilter = document.getElementById("scol-filter-classe");
       const bulClassFilter = document.getElementById("bul-filter-classe");
+      const pmClassFilter = document.getElementById("pm-classe-filter");
 
       if (inscSelect) {
         const prev = inscSelect.value;
         inscSelect.innerHTML = `<option value="">-- Classe --</option>` + classes.map((c) => `<option value="${escapeHtml(c.code)}">${escapeHtml(c.code)} — ${escapeHtml(c.libelle)}</option>`).join("");
         if (prev) inscSelect.value = prev;
       }
-      [matSelect, matFilter, elvFilter, scolFilter, bulClassFilter].forEach((sel, idx) => {
+      [matSelect, matFilter, elvFilter, scolFilter, bulClassFilter, pmClassFilter].forEach((sel, idx) => {
         if (!sel) return;
         const prev = sel.value;
         sel.innerHTML = (idx === 0 ? `<option value="">-- Classe --</option>` : `<option value="">Toutes</option>`) +
@@ -2684,6 +3720,7 @@
       }
       renderEleves();
       renderScolarite();
+      renderPaiementsParMois();
     }
 
     function renderEleves() {
@@ -3412,7 +4449,10 @@
       const tbody = document.getElementById("tbody-scolarite");
       if (!tbody) return;
       const now = new Date();
-      document.getElementById("scol-due-date-info").textContent = `📅 ${now.toLocaleDateString("fr-FR")} (${getElapsedSchoolMonthsCount(now)} mois dûs)`;
+      const elapsedM = getElapsedSchoolMonthsCount(now);
+      const currentMonthIdx = elapsedM > 0 ? elapsedM - 1 : 0;
+      const currentMonthLabel = LONG_MONTHS[currentMonthIdx] || "Octobre";
+      const overdueCount = getOverdueSchoolMonthsCount(now); document.getElementById("scol-due-date-info").textContent = `📅 ${now.toLocaleDateString("fr-FR")} • Reste = impayés échus uniquement (${overdueCount} mois hors mois en cours)`;
       const nomQ = (document.getElementById("scol-search-nom")?.value || "").toLowerCase();
       const cls = document.getElementById("scol-filter-classe")?.value ?? "";
       const canSuper = isSuperAdmin();
@@ -3421,8 +4461,21 @@
         .filter((el) => (el.nom + " " + el.prenom + " " + el.matricule).toLowerCase().includes(nomQ) && (!cls || el.idNiveau === cls))
         .sort((a, b) => compareIdAsc(a.matricule || a.id, b.matricule || b.id));
       tbody.innerHTML = filtered.map((el) => {
+        const monthlyFee = getStudentMonthlyFee(el);
         const cells = MONTHS.map((m) => {
           const sum = state.paiements.filter((p) => p.matricule === el.matricule && p.moisCode === m).reduce((a, p) => a + p.aPayez, 0);
+          const st = getMonthUnpaidStatus(m, now);
+          const dueM = monthlyFee > 0 ? Math.max(0, monthlyFee - sum) : 0;
+          if (monthlyFee > 0 && dueM === 0) {
+            return `<td style="background:#f0fdf4; color:#15803d; font-weight:700;">${sum}</td>`;
+          }
+          if (st.isOverdueRollover && dueM > 0) {
+            const label = sum > 0 ? `${sum} (imp. ${dueM})` : `IMPAYÉ (${dueM})`;
+            return `<td style="background:#fef2f2; color:#b91c1c; font-weight:800;" title="Mois échu / reporté impayé">${label}</td>`;
+          }
+          if (st.isDue && dueM > 0) {
+            return `<td style="background:#fffbeb; color:#b45309; font-weight:700;" title="Mois en cours exigible">${sum > 0 ? sum : "Dû"}</td>`;
+          }
           return `<td>${sum > 0 ? sum : ""}</td>`;
         }).join("");
         const info = computeStudentResteAuJour(el, now);
@@ -3440,7 +4493,7 @@
           <tr class="${el.id === state.selectedEleveId ? "selected-row" : ""}" onclick="selectEleve('${el.id}')">
             <td>${escapeHtml(el.matricule)}</td><td>${escapeHtml(el.famille)}</td><td>${escapeHtml(el.nom)}</td><td>${escapeHtml(el.prenom)}</td><td>${escapeHtml(el.idNiveau)}</td>
             ${cells}
-            <td class="${info.reste > 0 ? "reste-positive" : "reste-zero"}">${info.reste} FCFA</td>
+            <td class="${info.reste > 0 ? "reste-positive" : "reste-zero"}" title="${escapeHtml(info.unpaidMonths.length ? "Impayé dès le début du mois : " + info.unpaidMonths.map(u => u.code + " (" + u.due + ")").join(", ") : "À jour")}">${info.reste} FCFA${info.reste > 0 ? ` <span style="font-size:10px;">(${info.unpaidMonths.map(u => u.code).join(",")})</span>` : ""}</td>
             <td>${pays || ""}</td>
           </tr>`;
       }).join("");
@@ -3821,7 +4874,7 @@
       document.getElementById("kpi-solde").textContent = state.eleves.filter((e) => computeStudentResteAuJour(e).reste > 0).length;
       document.getElementById("kpi-inscriptions").textContent = state.inscriptions.length;
 
-      const totalAttendu = state.eleves.reduce((a, e) => a + computeStudentResteAuJour(e).dueAuJour, 0);
+      const totalAttendu = state.eleves.reduce((a, e) => a + (getOverdueSchoolMonthsCount() * getStudentMonthlyFee(e)), 0);
       const taux = totalAttendu > 0 ? Math.min(100, Math.round((sommeScolarite / totalAttendu) * 100)) : 0;
       document.getElementById("kpi-taux").textContent = taux;
       document.getElementById("donut-recouvrement").style.background = `conic-gradient(#16a34a 0% ${taux}%, #2563eb ${taux}% 100%)`;
@@ -3984,7 +5037,7 @@
 
       printReport({
         title: "Paiements d'Octobre à Juin et Restes Dûs",
-        subtitle: `Situation au ${now.toLocaleDateString("fr-FR")} (${getElapsedSchoolMonthsCount(now)} mois écoulés)${cls ? ` — Classe : ${cls}` : ""}`,
+        subtitle: `Paiements Oct–Juin & impayés échus (hors mois en cours) au ${now.toLocaleDateString("fr-FR")}${cls ? ` — Classe : ${cls}` : ""}`,
         headers: ["Matricule", "Élève", "Classe", ...MONTHS, "Total payé", "Reste dû"],
         rows,
         summary: [
@@ -4040,6 +5093,152 @@
       openThermal80mmWindow({ docTitle: "Reçu Famille", lines: [["Famille", document.getElementById("fam-select").value]], amountLabel: "Somme :", amountValue: `${total} FCFA`, dateStr: new Date().toISOString().slice(0, 10) });
     }
 
+
+    function scrollToPaiementsParMois() {
+      const el = document.getElementById("submodule-paiements-mois");
+      if (el) {
+        el.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+
+    function renderPaiementsParMois() {
+      const moisSel = document.getElementById("pm-mois-select");
+      const clsSel = document.getElementById("pm-classe-filter");
+      const tbody = document.getElementById("tbody-paiements-mois");
+      if (!moisSel || !tbody) return;
+
+      const selectedMois = moisSel.value || "Décembre";
+      const moisCode = LONG_TO_CODE[selectedMois] || "DEC";
+      const selectedCls = clsSel?.value || "";
+
+      const eligibleStudents = state.eleves.filter((el) => !selectedCls || el.idNiveau === selectedCls);
+      const monthPayments = state.paiements
+        .filter((p) => (p.moisCode === moisCode || p.mois === selectedMois) && (!selectedCls || p.classe === selectedCls))
+        .sort(comparePaymentOrder);
+
+      const paidMatricules = new Set(monthPayments.map((p) => p.matricule));
+      const totalMois = monthPayments.reduce((s, p) => s + Number(p.aPayez || 0), 0);
+      const countPaid = eligibleStudents.filter((el) => paidMatricules.has(el.matricule)).length;
+      const countUnpaid = Math.max(0, eligibleStudents.length - countPaid);
+
+      document.getElementById("pm-stat-mois").textContent = selectedMois;
+      document.getElementById("pm-stat-count").textContent = `${countPaid} / ${eligibleStudents.length}`;
+      document.getElementById("pm-stat-total").textContent = `${totalMois.toLocaleString("fr-FR")} FCFA`;
+      document.getElementById("pm-stat-impayes").textContent = countUnpaid;
+
+      if (!monthPayments.length) {
+        tbody.innerHTML = `<tr><td colspan="8" style="text-align:center; padding:14px; color:#64748b;">Aucun paiement enregistré pour <strong>${escapeHtml(selectedMois)}</strong>${selectedCls ? ` (${escapeHtml(selectedCls)})` : ""}.</td></tr>`;
+      } else {
+        tbody.innerHTML = monthPayments.map((p) => {
+          const el = state.eleves.find((e) => e.matricule === p.matricule);
+          const monthlyFee = el ? getStudentMonthlyFee(el) : Number(p.devaitPayez || 0);
+          const totalPaidOnMonth = state.paiements
+            .filter((x) => x.matricule === p.matricule && (x.moisCode === moisCode || x.mois === selectedMois))
+            .reduce((s, x) => s + Number(x.aPayez || 0), 0);
+          const resteMois = monthlyFee > 0 ? Math.max(0, monthlyFee - totalPaidOnMonth) : 0;
+          const mStatus = getMonthUnpaidStatus(moisCode, new Date());
+          const statutBadge = resteMois === 0
+            ? `<span style="color:#15803d; font-weight:800;">🟢 Soldé</span>`
+            : (mStatus.isOverdueRollover
+                ? `<span style="color:#b91c1c; font-weight:800;">🔴 Impayé (reporté)</span>`
+                : (totalPaidOnMonth === 0
+                    ? `<span style="color:#b91c1c; font-weight:800;">🔴 Impayé (dès le 1er)</span>`
+                    : `<span style="color:#b45309; font-weight:800;">🟠 Partiel</span>`));
+
+          return `
+            <tr>
+              <td>${escapeHtml(p.datePaiement || "-")}</td>
+              <td><strong>${escapeHtml(p.matricule)}</strong></td>
+              <td>${escapeHtml((p.nom || "") + " " + (p.prenom || ""))}</td>
+              <td>${escapeHtml(p.classe || "-")}</td>
+              <td>${escapeHtml(p.mois || selectedMois)}</td>
+              <td style="font-weight:800; color:#15803d;">${Number(p.aPayez || 0).toLocaleString("fr-FR")} FCFA</td>
+              <td class="${resteMois > 0 ? "reste-positive" : "reste-zero"}">${resteMois.toLocaleString("fr-FR")} FCFA</td>
+              <td>${statutBadge}</td>
+            </tr>`;
+        }).join("");
+      }
+
+      // Mise à jour des 3 grandes cases en bas
+      const { sommeEntrees, sommeSorties, soldeCaisse } = getCaisseTotals();
+      const bigE = document.getElementById("scol-big-entrees");
+      const bigS = document.getElementById("scol-big-sorties");
+      const bigSol = document.getElementById("scol-big-solde");
+      if (bigE) bigE.textContent = `${sommeEntrees.toLocaleString("fr-FR")} FCFA`;
+      if (bigS) bigS.textContent = `${sommeSorties.toLocaleString("fr-FR")} FCFA`;
+      if (bigSol) bigSol.textContent = `${soldeCaisse.toLocaleString("fr-FR")} FCFA`;
+    }
+
+    function printPaiementsMoisReport() {
+      const selectedMois = document.getElementById("pm-mois-select")?.value || "Décembre";
+      const moisCode = LONG_TO_CODE[selectedMois] || "DEC";
+      const selectedCls = document.getElementById("pm-classe-filter")?.value || "";
+      const monthPayments = state.paiements
+        .filter((p) => (p.moisCode === moisCode || p.mois === selectedMois) && (!selectedCls || p.classe === selectedCls))
+        .sort(comparePaymentOrder);
+      const totalMois = monthPayments.reduce((s, p) => s + Number(p.aPayez || 0), 0);
+      const { sommeEntrees, sommeSorties, soldeCaisse } = getCaisseTotals();
+
+      printReport({
+        title: `État des Paiements — Mois de ${selectedMois}`,
+        subtitle: selectedCls ? `Classe : ${selectedCls}` : "Toutes les classes",
+        headers: ["Date", "Matricule", "Élève", "Classe", "Mois", "Montant payé"],
+        rows: monthPayments.map((p) => [
+          p.datePaiement || "-",
+          p.matricule,
+          `${p.nom || ""} ${p.prenom || ""}`.trim(),
+          p.classe || "-",
+          p.mois || selectedMois,
+          `${Number(p.aPayez || 0).toLocaleString("fr-FR")} FCFA`
+        ]),
+        summary: [
+          { label: `Total ${selectedMois}`, value: `${totalMois.toLocaleString("fr-FR")} FCFA` },
+          { label: "Total Entrées (Global)", value: `${sommeEntrees.toLocaleString("fr-FR")} FCFA` },
+          { label: "Total Sorties (Global)", value: `${sommeSorties.toLocaleString("fr-FR")} FCFA` },
+          { label: "Solde Caisse", value: `${soldeCaisse.toLocaleString("fr-FR")} FCFA` }
+        ]
+      });
+    }
+
+    function printNonPayesMoisReport() {
+      const selectedMois = document.getElementById("pm-mois-select")?.value || "Décembre";
+      const moisCode = LONG_TO_CODE[selectedMois] || "DEC";
+      const selectedCls = document.getElementById("pm-classe-filter")?.value || "";
+
+      const rows = state.eleves
+        .filter((el) => !selectedCls || el.idNiveau === selectedCls)
+        .map((el) => {
+          const monthlyFee = getStudentMonthlyFee(el);
+          const paidOnMonth = state.paiements
+            .filter((p) => p.matricule === el.matricule && (p.moisCode === moisCode || p.mois === selectedMois))
+            .reduce((s, p) => s + Number(p.aPayez || 0), 0);
+          const due = Math.max(0, monthlyFee - paidOnMonth);
+          return { el, monthlyFee, paidOnMonth, due };
+        })
+        .filter((x) => x.due > 0)
+        .sort((a, b) => compareIdAsc(a.el.idNiveau || "ZZZ", b.el.idNiveau || "ZZZ"));
+
+      const totalDue = rows.reduce((s, x) => s + x.due, 0);
+
+      printReport({
+        title: `Élèves Non Payés / Reliquats — Mois de ${selectedMois}`,
+        subtitle: selectedCls ? `Classe : ${selectedCls}` : "Toutes les classes",
+        headers: ["Classe", "Matricule", "Nom & Prénom", "Mensualité", "Déjà payé", "Reste dû"],
+        rows: rows.map(({ el, monthlyFee, paidOnMonth, due }) => [
+          el.idNiveau || "-",
+          el.matricule,
+          `${el.nom} ${el.prenom}`.trim(),
+          `${monthlyFee.toLocaleString("fr-FR")} FCFA`,
+          `${paidOnMonth.toLocaleString("fr-FR")} FCFA`,
+          `${due.toLocaleString("fr-FR")} FCFA`
+        ]),
+        summary: [
+          { label: "Élèves concernés", value: rows.length },
+          { label: `Total reste dû (${selectedMois})`, value: `${totalDue.toLocaleString("fr-FR")} FCFA` }
+        ]
+      });
+    }
+
     function renderAll() {
       sortAllStateByIdAsc();
       recalculateNotesCount();
@@ -4059,6 +5258,166 @@
       updatePaymentAllocationPreview();
       applyRoleRestrictions();
     }
+
+
+    // === AJOUTS UX ZERO FRICTION (JOURNAL, CONFIRMATION, RECU 80MM DETAILLE) ===
+    if (!Array.isArray(state.activityLog)) state.activityLog = [];
+    let pendingPaymentPayload = null;
+
+    function logActivity(message, level = "info") {
+      const timeStr = new Date().toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
+      const icon = level === "error" ? "🔴" : (level === "warn" ? "🟠" : "🟢");
+      if (!Array.isArray(state.activityLog)) state.activityLog = [];
+      state.activityLog.unshift({ time: timeStr, level, icon, message });
+      state.activityLog = state.activityLog.slice(0, 30);
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+      renderActivityJournal();
+    }
+
+    function renderActivityJournal() {
+      const ul = document.getElementById("zf-journal-list");
+      if (!ul) return;
+      const list = Array.isArray(state.activityLog) ? state.activityLog : [];
+      if (!list.length) {
+        ul.innerHTML = `<li style="color:#64748b;">🟢 Aucune action récente enregistrée.</li>`;
+        return;
+      }
+      ul.innerHTML = list.slice(0, 12).map((item) => `
+        <li><span>${escapeHtml(item.icon || "🟢")}</span><strong>${escapeHtml(item.time)}</strong><span>— ${escapeHtml(item.message)}</span></li>
+      `).join("");
+    }
+
+    function openDerniereActionModal() {
+      const list = Array.isArray(state.activityLog) ? state.activityLog : [];
+      const itemsHtml = list.length
+        ? `<ul style="margin-left:16px; font-size:12.5px; line-height:1.6;">${list.slice(0, 10).map((i) => `<li>${escapeHtml(i.icon)} <strong>${escapeHtml(i.time)}</strong> — ${escapeHtml(i.message)}</li>`).join("")}</ul>`
+        : "<p>Aucune action enregistrée pour le moment.</p>";
+      openSimpleModal("🕒 Que s'est-il passé ? (Dernières actions)", itemsHtml);
+    }
+
+    function executeValidatedPayment(payload) {
+      const { matricule, apayer, monthlyFee, startMonth, dateStr, nom, prenom, classe, allocations } = payload;
+      let lastRec = null;
+      allocations.forEach((alloc, idx) => {
+        const rec = {
+          id: "PAY-" + Date.now() + "-" + idx,
+          matricule,
+          nom,
+          prenom,
+          classe,
+          datePaiement: dateStr,
+          devaitPayez: monthlyFee,
+          aPayez: alloc.amount,
+          mois: alloc.mois,
+          moisCode: alloc.moisCode,
+          reste: monthlyFee > 0 ? Math.max(0, monthlyFee - alloc.amount) : 0
+        };
+        state.paiements.push(rec);
+        upsertEntreeFromPaiement(rec, "Scolarité mensuelle");
+        lastRec = rec;
+      });
+      state.lastPaiement = lastRec;
+      document.getElementById("pay-apayer").value = 0;
+      updatePaymentAllocationPreview();
+      logActivity(`Encaissement ${apayer} FCFA pour ${nom} ${prenom} (${matricule}) — ${allocations.map(a => a.moisCode).join(", ")}`, "info");
+      saveState();
+    }
+
+    const _origSubmitPaiement = submitPaiement;
+    submitPaiement = function(e) {
+      e.preventDefault();
+      if (!getRolePermissions().canPay) return;
+      const matricule = document.getElementById("pay-matricule").value.trim();
+      const apayer = Number(document.getElementById("pay-apayer").value || 0);
+      const monthlyFee = Number(document.getElementById("pay-devait").value || 0);
+      const startMonth = document.getElementById("pay-mois").value;
+      const dateStr = document.getElementById("pay-date").value || new Date().toISOString().slice(0, 10);
+      const nom = document.getElementById("pay-nom").value;
+      const prenom = document.getElementById("pay-prenom").value;
+      const classe = document.getElementById("pay-classe").value;
+
+      if (!matricule || apayer <= 0) {
+        logActivity("Erreur : élève non sélectionné ou montant vide, rien n'a été enregistré.", "error");
+        return;
+      }
+      const { allocations } = computeCappedMonthlyAllocations(matricule, startMonth, monthlyFee, apayer);
+      if (!allocations.length) {
+        logActivity("Erreur : impossible de répartir le montant (vérifiez le mois ou le plafond).", "warn");
+        return;
+      }
+
+      const elObj = state.eleves.find((x) => x.matricule === matricule);
+      const infoBefore = elObj ? computeStudentResteAuJour(elObj) : null;
+      const resteApres = infoBefore ? Math.max(0, infoBefore.reste - apayer) : 0;
+
+      pendingPaymentPayload = { matricule, apayer, monthlyFee, startMonth, dateStr, nom, prenom, classe, allocations };
+      openModal(
+        "Confirmation avant encaissement",
+        `
+          <div class="zf-confirm-box">
+            <div><strong>Voulez-vous vraiment encaisser ?</strong></div>
+            <div>• <strong>Élève :</strong> ${escapeHtml(nom)} ${escapeHtml(prenom)} (${escapeHtml(classe || "-")})</div>
+            <div>• <strong>Montant reçu :</strong> ${apayer.toLocaleString("fr-FR")} FCFA (${escapeHtml(startMonth)})</div>
+            <div>• <strong>Reste estimé après ce versement :</strong> ${resteApres.toLocaleString("fr-FR")} FCFA</div>
+          </div>
+        `,
+        [
+          { label: "NON, CORRIGER", onClick: () => { pendingPaymentPayload = null; closeModal(); } },
+          {
+            label: "OUI, ENCAISSER ✓", primary: true,
+            onClick: () => {
+              const payload = pendingPaymentPayload;
+              pendingPaymentPayload = null;
+              closeModal();
+              if (payload) executeValidatedPayment(payload);
+            }
+          }
+        ]
+      );
+    };
+
+    const _origPrintThermal80mmPayment = printThermal80mmPayment;
+    printThermal80mmPayment = function() {
+      const p = state.lastPaiement;
+      if (!p) return _origPrintThermal80mmPayment();
+      const elObj = state.eleves.find((e) => e.matricule === p.matricule);
+      const info = elObj ? computeStudentResteAuJour(elObj) : null;
+      const moisResume = MONTHS.map((m) => {
+        const sum = state.paiements
+          .filter((x) => x.matricule === p.matricule && x.moisCode === m)
+          .reduce((s, x) => s + Number(x.aPayez || 0), 0);
+        return sum > 0 ? `${m}:${sum}` : null;
+      }).filter(Boolean).join(" | ") || p.mois;
+
+      const receiptNo = "RCU-" + String(p.id || Date.now()).slice(-6);
+      const timeNow = new Date().toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
+
+      openThermal80mmWindow({
+        docTitle: "Reçu de Paie 80mm",
+        lines: [
+          ["N° Reçu", receiptNo],
+          ["Matricule", p.matricule],
+          ["Élève", `${p.nom || ""} ${p.prenom || ""}`.trim()],
+          ["Classe", p.classe || "-"],
+          ["Détail mois", moisResume],
+          ["Total payé", `${info ? info.totalPaye : p.aPayez} FCFA`],
+          ["Caissier", state.activeUser?.username || "Caisse"]
+        ],
+        amountLabel: "Montant encaissé :",
+        amountValue: `${Number(p.aPayez || 0).toLocaleString("fr-FR")} FCFA`,
+        resteValue: info ? `${info.reste.toLocaleString("fr-FR")} FCFA` : null,
+        dateStr: `${p.datePaiement || ""} à ${timeNow}`,
+        footerNote: "Conservez ce reçu en cas de contrôle"
+      });
+    };
+
+    const _origRenderAll = renderAll;
+    renderAll = function() {
+      _origRenderAll();
+      renderActivityJournal();
+      renderStatistiques();
+    };
+    renderActivityJournal();
 
     renderAll();
     loadFromSupabaseTables();
